@@ -109,7 +109,11 @@ function Login() {
       {mode === 'up' && (
         <label>
           <input type="checkbox" checked={agree} onChange={e => setAgree(e.target.checked)} style={{ width: 'auto' }} />{' '}
-          I agree to be kind, encouraging, and respectful. No hate, harassment, or put-downs.
+                    I am 18 or older, and I agree to the{' '}
+          <a href="https://github.com/IntegrityRising101/Integrity-Circle/blob/main/TERMS.md" target="_blank" rel="noreferrer">Terms</a>,{' '}
+          <a href="https://github.com/IntegrityRising101/Integrity-Circle/blob/main/PRIVACY.md" target="_blank" rel="noreferrer">Privacy Policy</a>, and{' '}
+          <a href="https://github.com/IntegrityRising101/Integrity-Circle/blob/main/COMMUNITY_RULES.md" target="_blank" rel="noreferrer">Community Rules</a>.
+          I promise to be kind and encouraging.
         </label>
       )}
       {err && <p className="err">{err}</p>}
